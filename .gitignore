@@ -1,0 +1,10 @@
+﻿# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Dependencies and generated output
+node_modules/
+.next/
+backend/uploads/
