@@ -24,12 +24,12 @@ for /L %%i in (1,1,30) do (
 
 :open_browser
 set "DEVSPACE_URL=http://localhost:3000"
-if exist "%ProgramFiles%\Google\Chrome\Application\chrome.exe" (
-    start "" "%ProgramFiles%\Google\Chrome\Application\chrome.exe" "%DEVSPACE_URL%"
-) else if exist "%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe" (
-    start "" "%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe" "%DEVSPACE_URL%"
-) else if exist "%LOCALAPPDATA%\Google\Chrome\Application\chrome.exe" (
-    start "" "%LOCALAPPDATA%\Google\Chrome\Application\chrome.exe" "%DEVSPACE_URL%"
+if exist "%ProgramFiles(x86)%\Microsoft\Edge\Application\msedge.exe" (
+    start "" "%ProgramFiles(x86)%\Microsoft\Edge\Application\msedge.exe" "%DEVSPACE_URL%"
+) else if exist "%ProgramFiles%\Microsoft\Edge\Application\msedge.exe" (
+    start "" "%ProgramFiles%\Microsoft\Edge\Application\msedge.exe" "%DEVSPACE_URL%"
+) else if exist "%LOCALAPPDATA%\Microsoft\Edge\Application\msedge.exe" (
+    start "" "%LOCALAPPDATA%\Microsoft\Edge\Application\msedge.exe" "%DEVSPACE_URL%"
 ) else (
     start "" "%DEVSPACE_URL%"
 )

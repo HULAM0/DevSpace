@@ -12,7 +12,7 @@ DevSpace is a project and team collaboration app for managing projects, tasks, b
 
 Requirements: Node.js and a local MongoDB server.
 
-After installing dependencies and configuring the environment files once, run `start.bat` from the project folder to open the backend and frontend in separate terminals, then launch DevSpace in Chrome (or your default browser if Chrome is not installed in a standard location).
+After installing dependencies and configuring the environment files once, run `start.bat` from the project folder to open the backend and frontend in separate terminals, then launch DevSpace in Microsoft Edge (or your default browser if Edge is not installed in a standard location).
 
 1. Configure the backend:
 
