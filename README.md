@@ -12,9 +12,9 @@ DevSpace is a project and team collaboration app for managing projects, tasks, b
 
 Requirements: Node.js and a local MongoDB server.
 
-After installing dependencies and configuring the environment files once, run `start.bat` from the project folder to open the backend and frontend in separate terminals, then launch DevSpace in Microsoft Edge (or your default browser if Edge is not installed in a standard location).
+Run the backend and frontend from two integrated terminals in VS Code. Open the project folder in VS Code, then run these commands:
 
-1. Configure the backend:
+### Terminal 1: Backend
 
    ```powershell
    cd backend
@@ -23,7 +23,7 @@ After installing dependencies and configuring the environment files once, run `s
    npm run dev
    ```
 
-2. In another terminal, configure and run the frontend:
+### Terminal 2: Frontend
 
    ```powershell
    cd frontend
