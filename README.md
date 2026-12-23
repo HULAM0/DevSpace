@@ -36,6 +36,8 @@ Open `http://localhost:3000`. The API health check is at `http://localhost:5000/
 
 To load demo data, run `npm run seed` from `backend`.
 
+For the full page map, API endpoints, source locations, and captured project output, see [Project Documentation](docs/PROJECT_DOCUMENTATION.md).
+
 ## Project layout
 
 ```text
